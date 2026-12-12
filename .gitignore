@@ -43,3 +43,9 @@ pnpm-debug.log*
 .cache/
 *.tsbuildinfo
 .eslintcache
+coverage/
+.turbo/
+
+# Python
+__pycache__/
+*.py[cod]
