@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+    --font-sans: "Chakra Petch", system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+    --font-display: "Orbitron", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-[#04050c] text-slate-100 overflow-x-hidden antialiased;
+    background-image: 
+      radial-gradient(circle at 50% 50%, rgba(15, 23, 42, 0.8) 0%, rgba(4, 5, 12, 1) 100%),
+      linear-gradient(rgba(20, 25, 45, 0.2) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(20, 25, 45, 0.2) 1px, transparent 1px);
+    background-size: 100% 100%, 30px 30px, 30px 30px;
+  }
+}
+
+.glitch-text {
+  text-shadow: 2px 0 #00f0ff, -2px 0 #ff2a85;
+  animation: glitch-anim 2s infinite alternate;
+}
+
+@keyframes glitch-anim {
+  0% { text-shadow: 2px 0 #00f0ff, -2px 0 #ff2a85; }
+  25% { text-shadow: -2px 0 #00f0ff, 2px 0 #ff2a85; }
+  50% { text-shadow: 2px 2px #00f0ff, -2px -2px #ff2a85; }
+  75% { text-shadow: -2px -2px #00f0ff, 2px 2px #ff2a85; }
+  100% { text-shadow: 2px -2px #00f0ff, -2px 2px #ff2a85; }
+}body {
+  touch-action: none;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+  overflow: hidden;
+}
